@@ -4,5 +4,6 @@
 
 导航
 
-- [d2l notes](d2l/d2l_notes)
+- [d2l notes](./d2l/d2l_notes)
 
+``
